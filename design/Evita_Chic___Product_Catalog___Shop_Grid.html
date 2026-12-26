@@ -1,0 +1,723 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evita Chic — Product Catalog &amp; Shop Grid</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7885b3ccf09c5c9c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#B8860B',
+        'light-primary': '#450081',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5E239D',
+        'light-on-primary-container': '#CCA0FF',
+        'light-secondary': '#7B5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC34D',
+        'light-on-secondary-container': '#715000',
+        'light-tertiary': '#482800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#673B00',
+        'light-on-tertiary-container': '#E6A665',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F7',
+        'light-on-background': '#1B1C1B',
+        'light-surface': '#FCF9F7',
+        'light-surface-dim': '#DCD9D8',
+        'light-surface-bright': '#FCF9F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F1',
+        'light-surface-container': '#F0EDEB',
+        'light-surface-container-high': '#EAE8E6',
+        'light-surface-container-highest': '#E5E2E0',
+        'light-on-surface': '#1B1C1B',
+        'light-surface-variant': '#EADEF0',
+        'light-on-surface-variant': '#4B4452',
+        'light-outline': '#7D7483',
+        'light-outline-variant': '#CEC3D4',
+        'light-inverse-surface': '#30302F',
+        'light-inverse-on-surface': '#F3F0EE',
+        'light-inverse-primary': '#DAB9FF',
+        'dark-primary': '#DAB9FF',
+        'dark-on-primary': '#470084',
+        'dark-primary-container': '#5E239D',
+        'dark-on-primary-container': '#CCA0FF',
+        'dark-secondary': '#F7BD48',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#BA880F',
+        'dark-on-secondary-container': '#2F1F00',
+        'dark-tertiary': '#FBB976',
+        'dark-on-tertiary': '#492900',
+        'dark-tertiary-container': '#673B00',
+        'dark-on-tertiary-container': '#E6A665',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131313',
+        'dark-on-background': '#E5E2E0',
+        'dark-surface': '#131313',
+        'dark-surface-dim': '#131313',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1B',
+        'dark-surface-container': '#20201F',
+        'dark-surface-container-high': '#2A2A29',
+        'dark-surface-container-highest': '#353534',
+        'dark-on-surface': '#E5E2E0',
+        'dark-surface-variant': '#4B4452',
+        'dark-on-surface-variant': '#CEC3D4',
+        'dark-outline': '#978D9D',
+        'dark-outline-variant': '#4B4452',
+        'dark-inverse-surface': '#E5E2E0',
+        'dark-inverse-on-surface': '#30302F',
+        'dark-inverse-primary': '#7841B8',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap;
+      direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Top Announcement Strip (Shared Shell) -->
+    <div class="bg-light-primary text-light-on-primary py-gutter-sm px-gutter-lg text-center">
+      <p class="font-label text-label-sm uppercase" data-design-text-token="label-sm">
+        Complimentary In-Boutique Alterations on All Wedding &amp; Gala Gowns
+      </p>
+    </div>
+
+    <!-- Sticky Solid Header (Shared Shell) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../evita-chic-home/EvitaChicHome.html" class="flex items-center shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbT8zedRIdInGUqfG7mAIjTXARpLytreB5bjBoatGFWT82iZozt7bCTDSAunPKe8hZ2f0_HgW63XgTwVbBMrQQLdI2EBfjhYhpu1FOGxpXAGmEX3e_8FhneUOO3ELP6xKoYkDnjXXDkkH-A3xuompO6bcUuPmp443vfR-ZaADEHsiMxaXrszQoAP7h8k39WrYSagLwhGY8pmdXv_0nW6cZmqTIhVf7-VHOuVa50LjhyMAKsxfn9yUZKdyH" alt="Evita Chic" class="h-14 -my-2 w-auto object-contain" data-stitch-original-src="40693bd196406402===../../uploads/oip-a56192.png">
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#catalog-top" aria-current="page" class="font-label text-label-lg uppercase text-light-primary border-b-2 border-light-primary pb-gutter-xs" data-design-text-token="label-lg">Collections</a>
+          <a href="../evita-chic-home/EvitaChicHome.html#occasions" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Occasions</a>
+          <a href="../evita-chic-home/EvitaChicHome.html#atelier" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Private Fittings</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="../evita-chic-home/EvitaChicHome.html#atelier" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-sm border border-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+            <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Book a Fitting</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="catalog-top" class="flex-1">
+
+      <!-- Catalog Header Banner -->
+      <section class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-gutter-xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">
+              Boutique Catalog
+            </span>
+            <h1 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Formal Dresses &amp; Evening Gowns
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Browse every silhouette available in our salon for weddings, black-tie receptions, and family milestones.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <span id="catalog-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+              Showing 8 of 8 pieces
+            </span>
+            <label class="flex items-center gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Sort</span>
+              <select id="catalog-sort" aria-label="Sort dresses" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shop Grid & Sidebar Filters -->
+      <section class="py-section bg-light-surface">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Filter Sidebar (3 columns) -->
+          <aside aria-label="Catalog filters" class="lg:col-span-3 bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Refine Selection</h2>
+              <button id="clear-filters" type="button" class="font-label text-label-sm uppercase text-light-primary hover:text-light-primary-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-sm">
+                Reset
+              </button>
+            </div>
+
+            <!-- Search Input -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Search</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-gutter-md pointer-events-none" aria-hidden="true">search</span>
+                <input id="catalog-search" type="search" placeholder="Silk, plum, cape..." class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+            </label>
+
+            <!-- Occasion Filter -->
+            <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Occasion</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <label class="flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="checkbox" value="wedding" class="filter-occasion rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Wedding Guest</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="checkbox" value="gala" class="filter-occasion rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Black-Tie Gala</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="checkbox" value="cocktail" class="filter-occasion rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Cocktail &amp; Reception</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="checkbox" value="mother" class="filter-occasion rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Mother of the Bride</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Silhouette Filter -->
+            <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Silhouette</span>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <button type="button" data-silhouette="all" aria-pressed="true" class="silhouette-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-sm uppercase transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">All</span>
+                </button>
+                <button type="button" data-silhouette="gown" aria-pressed="false" class="silhouette-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-label text-label-sm uppercase hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Floor Gown</span>
+                </button>
+                <button type="button" data-silhouette="midi" aria-pressed="false" class="silhouette-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-label text-label-sm uppercase hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Midi</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Salon Assistance Card -->
+            <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Stylist Note</span>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Every gown includes complimentary hemming and bodice tailoring at our salon.
+              </p>
+            </div>
+          </aside>
+
+          <!-- Right Shop Grid (9 columns) -->
+          <div class="lg:col-span-9 flex flex-col gap-gutter-lg">
+
+            <!-- Empty State (hidden by default) -->
+            <div id="catalog-empty" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-display-md text-light-on-surface-variant" aria-hidden="true">checkroom</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">No dresses match those filters</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+                Clear one or more occasion filters to view the full seasonal collection.
+              </p>
+              <button type="button" onclick="resetAllFilters()" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-xl py-gutter-sm rounded-sm border border-light-primary">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Show All Dresses</span>
+              </button>
+            </div>
+
+            <!-- 3-Column Shop Grid -->
+            <div id="shop-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+              <!-- 1. Celeste Draped Midi -->
+              <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-name="Celeste Draped Midi" data-price="385" data-order="1" data-occasions="wedding cocktail mother" data-silhouette="midi" data-fabric="Aubergine Stretch Crepe" data-sizes="4, 6, 8, 10, 12, 14, 16, 18" data-img="../../uploads/placeholder1-99cfa8.jpg" class="shop-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                <div>
+                  <div class="relative aspect-[3/4] w-full bg-light-surface-container overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1mx-X5jsQfUSQpZMGRJgEJGyPyFuK7NdP1z2xrNWUgwLFAxJKeJHqgi3kyVUtv8QDazVmZZY0vCzhbbB3pksnf4-9IbEf8Jq3pay2NDe2UPlXBNn0DbFL7j03o4gQ_p-Dz_UeOC43lRsLhnfkDV2a7vM34GftSFswSRhaz6XRrl9eBdzmDxei7UewEgC5UWIqkgjzdE8MoEhHD-soPyhzJ3v_Flk6256iSD8ZOnXJal1g9XxAIkzJgb0S" alt="Celeste Draped Midi Dress in deep plum" class="w-full h-full object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="b423ecc149e6150a===../../uploads/placeholder1-99cfa8.jpg">
+                    <button type="button" aria-label="Save Celeste Draped Midi to wishlist" onclick="toggleWishlist(this)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="wishlist-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-9 h-9 bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Cocktail &amp; Reception</span>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Celeste Draped Midi</h3>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$385</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Sculpted off-shoulder neckline in deep aubergine stretch crepe.
+                    </p>
+                  </div>
+                </div>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sizes 4–18</span>
+                  <button type="button" onclick="openQuickView(this.closest(&#39;.shop-card&#39;))" class="font-label text-label-lg uppercase text-light-primary hover:text-light-primary-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+                    Quick View
+                  </button>
+                </div>
+              </article>
+
+              <!-- 2. Valentina Satin Gown -->
+              <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-name="Valentina Satin Gown" data-price="540" data-order="2" data-occasions="wedding gala" data-silhouette="gown" data-fabric="Ruby Silk-Blend Satin" data-sizes="2, 4, 6, 8, 10, 12, 14, 16" data-img="../../uploads/placeholder2-d624eb.jpg" class="shop-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                <div>
+                  <div class="relative aspect-[3/4] w-full bg-light-surface-container overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeoWOOnLUHVxKZyu2_WqkG6JPTDEf7XPWdxoxFzxWHZ3QzMKPTTPo7HwtHP_BVy34eczzea6Zg8W2whk6R_pa89jzxOMaccZ5mIiBZ2tWM0KbqkbsyCosf-UWy0p9gB5x_bjcyekXN7btg5XwuL0S6oQHhObo1UYoiHCFEb-HwkGIwIsWYcWKbaZqJ571HjJQ7ssnlcY7abUYUI22UZOwcjffL54CqTyhB41gtGvs6q9wURJUdOrSh98M" alt="Valentina Satin Gown in crimson" class="w-full h-full object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="5b438e014a68161d===../../uploads/placeholder2-d624eb.jpg">
+                    <button type="button" aria-label="Save Valentina Satin Gown to wishlist" onclick="toggleWishlist(this)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="wishlist-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-9 h-9 bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Black-Tie Gala</span>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Valentina Satin Gown</h3>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$540</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Bias-cut ruby satin with ruched bodice and tailored side slit.
+                    </p>
+                  </div>
+                </div>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sizes 2–16</span>
+                  <button type="button" onclick="openQuickView(this.closest(&#39;.shop-card&#39;))" class="font-label text-label-lg uppercase text-light-primary hover:text-light-primary-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+                    Quick View
+                  </button>
+                </div>
+              </article>
+
+              <!-- 3. Seraphina One-Shoulder -->
+              <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-name="Seraphina One-Shoulder" data-price="480" data-order="3" data-occasions="gala cocktail wedding" data-silhouette="gown" data-fabric="Berry Lurex Jersey" data-sizes="2, 4, 6, 8, 10, 12, 14, 16" data-img="../../uploads/placeholder3-a155de.jpg" class="shop-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                <div>
+                  <div class="relative aspect-[3/4] w-full bg-light-surface-container overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC-OtT6wp4MotNy82k_h-UDjb2STaAD3gGzkLpf-pCeYXEFMhw8G-ZsEs7R-DSqg8I32cPQ2-ROwlkyPe1oOOyNW39tISd8z0SIm60Wx_ETR8Ee6gFuDa-Ggoovrs1UBxM3Kw0kBQuYlZdgEdw51RvS6JKA71n0KmTubvNEtyLazYccFTAQU2IErr1-vuEZFwXg_IbfixN42sZX0X4P7Tn_Vni15S57Eh79ujwu9XzFUbWeoNMS0GEXSux" alt="Seraphina One-Shoulder Gown in shimmering berry" class="w-full h-full object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="0a40c6dfccb02553===../../uploads/placeholder3-a155de.jpg">
+                    <button type="button" aria-label="Save Seraphina One-Shoulder to wishlist" onclick="toggleWishlist(this)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="wishlist-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-9 h-9 bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Evening &amp; Wedding</span>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Seraphina One-Shoulder</h3>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$480</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Luminous berry lurex knit with asymmetric drape and floor-sweeping hem.
+                    </p>
+                  </div>
+                </div>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sizes 2–16</span>
+                  <button type="button" onclick="openQuickView(this.closest(&#39;.shop-card&#39;))" class="font-label text-label-lg uppercase text-light-primary hover:text-light-primary-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+                    Quick View
+                  </button>
+                </div>
+              </article>
+
+              <!-- 4. Aurelia Silk Gown -->
+              <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-name="Aurelia Silk Gown" data-price="590" data-order="4" data-occasions="mother wedding gala" data-silhouette="gown" data-fabric="Emerald Heavy Silk Satin" data-sizes="6, 8, 10, 12, 14, 16, 18" data-img="../../images/gown_emerald_silk.jpg" class="shop-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                <div>
+                  <div class="relative aspect-[3/4] w-full bg-light-surface-container overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8BL6T--BR4N0f3xUnPWqmAznYkgahU8DfzRLJuBOsZDC8nz_wvYdiKgA_ZXLm5ZMbal-vXq-DBrr9OufflE6-3nwp41YMmH-9LV7iNcamA3HH09RUjzKZdXl_K6ownNO0d25e8c56nM87nY1nxEl5_-0aw690FV0mEPhK3KN7wcznJenJL7Jwg3av0pZO0veIbZIRLeBD4Kn8Hi0KOYBo63_puMH72mHr0oiw92HCle1j-z417czqfjAd" alt="Aurelia Silk Gown in emerald" class="w-full h-full object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="0f0d2510a6fdde86===../../images/gown_emerald_silk.jpg">
+                    <button type="button" aria-label="Save Aurelia Silk Gown to wishlist" onclick="toggleWishlist(this)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="wishlist-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-9 h-9 bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Mother of the Bride</span>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Aurelia Silk Gown</h3>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$590</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Deep emerald silk-satin with softly draped cowl neckline and column skirt.
+                    </p>
+                  </div>
+                </div>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sizes 6–18</span>
+                  <button type="button" onclick="openQuickView(this.closest(&#39;.shop-card&#39;))" class="font-label text-label-lg uppercase text-light-primary hover:text-light-primary-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+                    Quick View
+                  </button>
+                </div>
+              </article>
+
+              <!-- 5. Camille Champagne Charmeuse -->
+              <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-name="Camille Charmeuse Gown" data-price="495" data-order="5" data-occasions="wedding mother" data-silhouette="gown" data-fabric="Champagne Silk Charmeuse" data-sizes="4, 6, 8, 10, 12, 14, 16" data-img="../../images/gown_champagne_charmeuse.jpg" class="shop-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                <div>
+                  <div class="relative aspect-[3/4] w-full bg-light-surface-container overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8vPVYRQj2rwhu1PDM6mrVgIRHWBjEC_IgsLRUhKQnGbCZIQmE7QeDI5IXT8J0ju1EFi2QCyKpEJH85kZKF3fmvaC-OQi8o0oZ1iA9O6wqZHegcu4QWCk18iWDhs1qPDkjc7ZolsaeHIXOfk6DzNqRVUytw_CuGPIrq9zkyQhJD-5_Y0UYo0VV-u4fLh8fX0aQVKLnF_gDGMGGgTh5XgORP3eTfbmRcWuBmA9HwrYPBLcFant4nGDaMg0sbR4nNAIAgvk" alt="Camille Champagne Charmeuse Gown" class="w-full h-full object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="5b4cdeb737e854e1===../../images/gown_champagne_charmeuse.jpg">
+                    <button type="button" aria-label="Save Camille Charmeuse Gown to wishlist" onclick="toggleWishlist(this)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="wishlist-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-9 h-9 bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Wedding Guest</span>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Camille Charmeuse</h3>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$495</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Warm champagne silk charmeuse cut on the bias for fluid movement.
+                    </p>
+                  </div>
+                </div>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sizes 4–16</span>
+                  <button type="button" onclick="openQuickView(this.closest(&#39;.shop-card&#39;))" class="font-label text-label-lg uppercase text-light-primary hover:text-light-primary-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+                    Quick View
+                  </button>
+                </div>
+              </article>
+
+              <!-- 6. Noemi Midnight Velvet Gown -->
+              <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-name="Noemi Velvet Gown" data-price="560" data-order="6" data-occasions="gala mother" data-silhouette="gown" data-fabric="Midnight Silk Velvet" data-sizes="4, 6, 8, 10, 12, 14, 16, 18" data-img="../../images/gown_midnight_velvet.jpg" class="shop-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                <div>
+                  <div class="relative aspect-[3/4] w-full bg-light-surface-container overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQ_EbV_3CqUZN7hGkfhPE05rGHQ-VjX5jTyXY9lO_o42Lpr7tUujcSUH4-ZrFMM-oOJb8dNDXsVLZlPLGvwiok-4RYWfGInpttHrvPXpBU1buUORjggnWa9pY61PulFl_ppFY6UK0OtVq5ZYPeift2JN_pHuh11TmAQ8EI6UOeRAf_eQbx6QkHSFtc015fIclQPxCyvlp--N76q4i4xevWMixbJ2AR3j9x35ipaT2leJXtaBFVdBuKJ8yU8f0QOw" alt="Noemi Midnight Velvet Gown" class="w-full h-full object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="4095899f5ba323b2===../../images/gown_midnight_velvet.jpg">
+                    <button type="button" aria-label="Save Noemi Velvet Gown to wishlist" onclick="toggleWishlist(this)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="wishlist-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-9 h-9 bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Black-Tie Gala</span>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Noemi Velvet Gown</h3>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$560</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Off-shoulder midnight velvet with structured bodice and sweeping train.
+                    </p>
+                  </div>
+                </div>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sizes 4–18</span>
+                  <button type="button" onclick="openQuickView(this.closest(&#39;.shop-card&#39;))" class="font-label text-label-lg uppercase text-light-primary hover:text-light-primary-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+                    Quick View
+                  </button>
+                </div>
+              </article>
+
+              <!-- 7. Lucia Rose Pleated Midi -->
+              <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-name="Lucia Pleated Midi" data-price="410" data-order="7" data-occasions="wedding cocktail" data-silhouette="midi" data-fabric="Dusty Rose Silk Chiffon" data-sizes="2, 4, 6, 8, 10, 12, 14" data-img="../../images/dress_rose_chiffon.jpg" class="shop-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                <div>
+                  <div class="relative aspect-[3/4] w-full bg-light-surface-container overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC-bRD9JqEIKmgvh7tNhF4HL8kOPd81LAlJZ-_bGLymIlgiYAd6trXy7YhKJs3cWaNspqx8_OhaFohBNJn1s69amryb_TMVfSlr3hHMpe1Z4chx-nHKEHCdPFjlFXXJ8tCRd7JfIVUkyDrb30nbsUVdBO1I2Oe8I1OBvJ-ZHbxcw46CO_4tat3ZqWtJIwQxpu_owSXSzjGB-kUv5IvIZ10dUlrvMIcEOFordelz5GZ6jUSOssKECp8ppPMZgU" alt="Lucia Rose Pleated Midi Dress" class="w-full h-full object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="e5478854cd88b52a===../../images/dress_rose_chiffon.jpg">
+                    <button type="button" aria-label="Save Lucia Pleated Midi to wishlist" onclick="toggleWishlist(this)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="wishlist-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-9 h-9 bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Cocktail &amp; Reception</span>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Lucia Pleated Midi</h3>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$410</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Micro-pleated dusty rose chiffon designed for garden and daytime weddings.
+                    </p>
+                  </div>
+                </div>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sizes 2–14</span>
+                  <button type="button" onclick="openQuickView(this.closest(&#39;.shop-card&#39;))" class="font-label text-label-lg uppercase text-light-primary hover:text-light-primary-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+                    Quick View
+                  </button>
+                </div>
+              </article>
+
+              <!-- 8. Isadora Plum Cape Gown -->
+              <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-name="Isadora Cape Gown" data-price="620" data-order="8" data-occasions="mother gala" data-silhouette="gown" data-fabric="Regal Plum Heavy Crepe" data-sizes="6, 8, 10, 12, 14, 16, 18" data-img="../../images/gown_plum_cape.jpg" class="shop-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-light-primary">
+                <div>
+                  <div class="relative aspect-[3/4] w-full bg-light-surface-container overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrClYQQsW6orqwaT9gGj61wb2dBbBlc8ZvUdkbc-zA1YzoTeIHZOIhMOLjCKL2X-F5-VBoOSTEOnpwBT4wURbHNo5KFVyqiweEkvdH4GKoIqla5F8iGMJHtaIQRqShbWXRACiPnRyKOWWBnEanBCM4rvpsBEwR6X3nK_2UsRL4RMaUE55FEHNlFdW0fIdVbPAviLd7x6j8k-Qs68548zrMSI2YkEAy95X3Nd6FilyG8zWKTiN3mGwXeFtg" alt="Isadora Plum Cape Gown" class="w-full h-full object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="b8ddf99244263941===../../images/gown_plum_cape.jpg">
+                    <button type="button" aria-label="Save Isadora Cape Gown to wishlist" onclick="toggleWishlist(this)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="wishlist-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-9 h-9 bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Mother of the Bride</span>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Isadora Cape Gown</h3>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$620</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Regal plum crepe gown with architectural cape sleeves and tailored waist.
+                    </p>
+                  </div>
+                </div>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sizes 6–18</span>
+                  <button type="button" onclick="openQuickView(this.closest(&#39;.shop-card&#39;))" class="font-label text-label-lg uppercase text-light-primary hover:text-light-primary-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+                    Quick View
+                  </button>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Quick View Modal -->
+    <div id="quick-view-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+      <div class="bg-light-surface border border-light-outline-variant rounded-sm max-w-3xl w-full grid grid-cols-1 md:grid-cols-12 overflow-hidden">
+        <div class="md:col-span-5 bg-light-surface-container aspect-[3/4]">
+          <img id="qv-img" src="https://lh3.googleusercontent.com/aida/ALJJyrC1mx-X5jsQfUSQpZMGRJgEJGyPyFuK7NdP1z2xrNWUgwLFAxJKeJHqgi3kyVUtv8QDazVmZZY0vCzhbbB3pksnf4-9IbEf8Jq3pay2NDe2UPlXBNn0DbFL7j03o4gQ_p-Dz_UeOC43lRsLhnfkDV2a7vM34GftSFswSRhaz6XRrl9eBdzmDxei7UewEgC5UWIqkgjzdE8MoEhHD-soPyhzJ3v_Flk6256iSD8ZOnXJal1g9XxAIkzJgb0S" alt class="w-full h-full object-cover object-top" data-stitch-original-src="b423ecc149e6150a===../../uploads/placeholder1-99cfa8.jpg">
+        </div>
+        <div class="md:col-span-7 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span id="qv-fabric" class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Fabric</span>
+                <h2 id="qv-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Dress Title</h2>
+              </div>
+              <button type="button" aria-label="Close quick view" onclick="closeQuickView()" class="inline-flex items-center justify-center w-9 h-9 bg-light-surface border border-light-outline-variant rounded-sm hover:border-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+              </button>
+            </div>
+            <span id="qv-price" class="font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$0</span>
+            <p id="qv-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md"></p>
+            <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Available Sizes in Salon</span>
+              <span id="qv-sizes" class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm"></span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../evita-chic-home/EvitaChicHome.html#atelier" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md rounded-sm border border-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+              <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Book Private Fitting for This Dress</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Boutique Footer (Shared Shell) -->
+    <footer class="bg-light-surface-container border-t border-light-outline-variant py-gutter-xl">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbT8zedRIdInGUqfG7mAIjTXARpLytreB5bjBoatGFWT82iZozt7bCTDSAunPKe8hZ2f0_HgW63XgTwVbBMrQQLdI2EBfjhYhpu1FOGxpXAGmEX3e_8FhneUOO3ELP6xKoYkDnjXXDkkH-A3xuompO6bcUuPmp443vfR-ZaADEHsiMxaXrszQoAP7h8k39WrYSagLwhGY8pmdXv_0nW6cZmqTIhVf7-VHOuVa50LjhyMAKsxfn9yUZKdyH" alt="Evita Chic" class="h-12 w-auto object-contain self-start" data-stitch-original-src="40693bd196406402===../../uploads/oip-a56192.png">
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Formal &amp; Family Celebration Dress Boutique · Tuesday–Sunday, 10:00–19:00
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-xl">
+          <a href="#catalog-top" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary" data-design-text-token="label-lg">Collections</a>
+          <a href="../evita-chic-home/EvitaChicHome.html#occasions" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary" data-design-text-token="label-lg">Occasions</a>
+          <a href="../evita-chic-home/EvitaChicHome.html#atelier" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary" data-design-text-token="label-lg">Private Fittings</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const grid = document.getElementById('shop-grid');
+    const cards = Array.from(document.querySelectorAll('.shop-card'));
+    const occasionCheckboxes = document.querySelectorAll('.filter-occasion');
+    const silhouetteChips = document.querySelectorAll('.silhouette-chip');
+    const searchInput = document.getElementById('catalog-search');
+    const sortSelect = document.getElementById('catalog-sort');
+    const countLabel = document.getElementById('catalog-count');
+    const emptyState = document.getElementById('catalog-empty');
+    const clearBtn = document.getElementById('clear-filters');
+
+    let activeSilhouette = 'all';
+
+    function applyFiltersAndSort() {
+      const selectedOccasions = Array.from(occasionCheckboxes)
+        .filter((cb) => cb.checked)
+        .map((cb) => cb.value);
+      const query = (searchInput.value || '').trim().toLowerCase();
+
+      let visibleCount = 0;
+
+      cards.forEach((card) => {
+        const cardOccasions = (card.getAttribute('data-occasions') || '').split(' ');
+        const cardSilhouette = card.getAttribute('data-silhouette');
+        const searchable = (
+          card.getAttribute('data-name') + ' ' +
+          card.getAttribute('data-fabric') + ' ' +
+          card.textContent
+        ).toLowerCase();
+
+        const matchesOccasion = selectedOccasions.length === 0 || selectedOccasions.some((o) => cardOccasions.includes(o));
+        const matchesSilhouette = activeSilhouette === 'all' || cardSilhouette === activeSilhouette;
+        const matchesSearch = !query || searchable.includes(query);
+
+        if (matchesOccasion && matchesSilhouette && matchesSearch) {
+          card.removeAttribute('hidden');
+          visibleCount += 1;
+        } else {
+          card.setAttribute('hidden', '');
+        }
+      });
+
+      const sortBy = sortSelect.value;
+      const sorted = [...cards].sort((a, b) => {
+        if (sortBy === 'price-asc') return Number(a.dataset.price) - Number(b.dataset.price);
+        if (sortBy === 'price-desc') return Number(b.dataset.price) - Number(a.dataset.price);
+        return Number(a.dataset.order) - Number(b.dataset.order);
+      });
+      sorted.forEach((c) => grid.appendChild(c));
+
+      countLabel.textContent = `Showing ${visibleCount} of ${cards.length} pieces`;
+      if (visibleCount === 0) {
+        emptyState.removeAttribute('hidden');
+      } else {
+        emptyState.setAttribute('hidden', '');
+      }
+    }
+
+    occasionCheckboxes.forEach((cb) => cb.addEventListener('change', applyFiltersAndSort));
+    searchInput.addEventListener('input', applyFiltersAndSort);
+    sortSelect.addEventListener('change', applyFiltersAndSort);
+
+    silhouetteChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        activeSilhouette = chip.getAttribute('data-silhouette');
+        silhouetteChips.forEach((c) => {
+          const isSelected = c === chip;
+          c.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          c.classList.toggle('bg-light-primary', isSelected);
+          c.classList.toggle('text-light-on-primary', isSelected);
+          c.classList.toggle('border-light-primary', isSelected);
+          c.classList.toggle('bg-light-surface', !isSelected);
+          c.classList.toggle('text-light-on-surface', !isSelected);
+          c.classList.toggle('border-light-outline-variant', !isSelected);
+        });
+        applyFiltersAndSort();
+      });
+    });
+
+    function resetAllFilters() {
+      occasionCheckboxes.forEach((cb) => { cb.checked = false; });
+      searchInput.value = '';
+      sortSelect.value = 'featured';
+      activeSilhouette = 'all';
+      silhouetteChips.forEach((c) => {
+        const isAll = c.getAttribute('data-silhouette') === 'all';
+        c.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+        c.classList.toggle('bg-light-primary', isAll);
+        c.classList.toggle('text-light-on-primary', isAll);
+        c.classList.toggle('border-light-primary', isAll);
+        c.classList.toggle('bg-light-surface', !isAll);
+        c.classList.toggle('text-light-on-surface', !isAll);
+        c.classList.toggle('border-light-outline-variant', !isAll);
+      });
+      applyFiltersAndSort();
+    }
+
+    clearBtn.addEventListener('click', resetAllFilters);
+
+    function toggleWishlist(btn) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const isSaved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', isSaved ? 'false' : 'true');
+      btn.classList.toggle('text-light-primary', !isSaved);
+      btn.classList.toggle('text-light-on-surface', isSaved);
+      if (icon) {
+        icon.style.fontVariationSettings = isSaved ? "'FILL' 0" : "'FILL' 1";
+      }
+    }
+
+    function openQuickView(card) {
+      if (!card) return;
+      document.getElementById('qv-img').src = card.dataset.img;
+      document.getElementById('qv-img').alt = card.dataset.name;
+      document.getElementById('qv-title').textContent = card.dataset.name;
+      document.getElementById('qv-fabric').textContent = card.dataset.fabric;
+      document.getElementById('qv-price').textContent = '$' + card.dataset.price;
+      document.getElementById('qv-sizes').textContent = card.dataset.sizes;
+      document.getElementById('qv-desc').textContent = card.querySelector('p').textContent.trim();
+      document.getElementById('quick-view-modal').removeAttribute('hidden');
+    }
+
+    function closeQuickView() {
+      document.getElementById('quick-view-modal').setAttribute('hidden', '');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Evita Chic — Formalwear & Occasion Dresses",
+  "description": "Curated boutique for sculpted evening gowns, cocktail silhouettes, and private salon fittings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

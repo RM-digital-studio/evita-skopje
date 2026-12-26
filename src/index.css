@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-champagne-gold: #B8860B;
+  --color-light-primary: #450081;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #5E239D;
+  --color-light-on-primary-container: #CCA0FF;
+  --color-light-secondary: #7B5800;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FDC34D;
+  --color-light-background: #FCF9F7;
+  --color-light-on-background: #1B1C1B;
+  --color-light-surface: #FCF9F7;
+  --color-light-surface-dim: #DCD9D8;
+  --color-light-surface-bright: #FCF9F7;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6F3F1;
+  --color-light-surface-container: #F0EDEB;
+  --color-light-surface-container-high: #EAE8E6;
+  --color-light-surface-container-highest: #E5E2E0;
+  --color-light-on-surface: #1B1C1B;
+  --color-light-surface-variant: #EADEF0;
+  --color-light-on-surface-variant: #4B4452;
+  --color-light-outline: #7D7483;
+  --color-light-outline-variant: #CEC3D4;
+
+  --font-display: "Bodoni Moda", Georgia, serif;
+  --font-headline: "Bodoni Moda", Georgia, serif;
+  --font-title: "Raleway", system-ui, -apple-system, sans-serif;
+  --font-body: "Raleway", system-ui, -apple-system, sans-serif;
+  --font-label: "Raleway", system-ui, -apple-system, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
